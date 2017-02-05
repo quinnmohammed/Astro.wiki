@@ -1,5 +1,5 @@
-Run
-1. cd Astro
+Run<br />
+1. cd Astro<br />
 2. heroku create
 3. git push heroku master.
 4. heroku ps:scale web=1
