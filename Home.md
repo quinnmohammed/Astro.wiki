@@ -4,7 +4,7 @@
 3. git push heroku master.<br />
 4. heroku ps:scale web=1<br />
 5. heroku open<br />
-<br />
+
 # Update<br />
 1. cd Astro<br />
 2. git add .<br />
