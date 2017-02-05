@@ -1,4 +1,4 @@
-Run<br />
+# Run<br />
 1. cd Astro<br />
 2. heroku create
 3. git push heroku master.
